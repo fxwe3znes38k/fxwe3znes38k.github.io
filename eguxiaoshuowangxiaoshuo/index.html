@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>额骨小说网小说_原创网络小说在线阅读_免费小说书库</title>
+<meta name="description" content="额骨小说网小说阅读入口，提供原创网络小说在线书库，涵盖都市、玄幻、悬疑、历史与言情题材，支持章节速览、收藏书架与智能筛选，随时免费畅读。">
+<meta name="keywords" content="额骨小说网小说,在线阅读,免费小说,网络小说,原创书库">
+<meta property="og:title" content="额骨小说网小说_原创网络小说在线阅读_免费小说书库">
+<meta property="og:description" content="额骨小说网小说阅读入口，提供原创网络小说在线书库，支持章节速览、收藏书架与智能筛选。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.egu-xiaoshuo.example/">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-dark:#25307f;
+  --brand-light:#7c8bf5;
+  --accent:#e0563f;
+  --accent-soft:#fdece7;
+  --ink:#1b1d2a;
+  --ink-soft:#4a4f66;
+  --line:#dde1ef;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(37,48,127,.10);
+  --shadow-hover:0 14px 38px rgba(37,48,127,.18);
+  --max:1180px;
+  font-size:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{margin:0 0 .6rem;line-height:1.35;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1rem;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;
+}
+.skip-link:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 62%,#5a68e8);
+  color:#eaeeff;
+  font-size:.84rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;padding:.5rem 0;}
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#8f9bff,#3b4fd8 70%);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav ul{display:flex;flex-wrap:wrap;gap:.2rem 1rem;align-items:center;}
+.nav a{
+  color:var(--ink-soft);font-size:.95rem;padding:.35rem .2rem;border-radius:6px;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none;}
+.nav-search{display:flex;gap:.4rem;}
+.nav-search input{
+  border:1px solid var(--line);border-radius:9px;padding:.45rem .65rem;font-size:.9rem;
+  width:9.5rem;background:#fff;color:var(--ink);
+}
+.nav-search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(59,79,216,.15);}
+.nav-search button{
+  border:0;border-radius:9px;background:var(--accent);color:#fff;padding:.45rem .7rem;
+  font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.nav-search button:hover{background:#c9432d;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(124,139,245,.35),transparent 60%),
+    linear-gradient(160deg,#ffffff,#eef1fd);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;}
+.hero-kicker{
+  display:inline-block;background:var(--accent-soft);color:#b53a24;
+  font-size:.8rem;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(59,79,216,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div{font-size:.82rem;color:var(--ink-soft);}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2;}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+
+/* ---------- 通用 section ---------- */
+section{padding:3rem 0;}
+.sec-head{max-width:46rem;margin-bottom:1.6rem;}
+.sec-head .badge{
+  font-size:.75rem;letter-spacing:2px;color:var(--brand);font-weight:700;display:block;margin-bottom:.35rem;
+}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* ---------- 分类筛选 ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:-.6rem 0 1.2rem;}
+
+/* ---------- 书籍网格 ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-books{grid-template-columns:repeat(auto-fill,minmax(255px,1fr));}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.book:hover,.book:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-light);}
+.book-cover{position:relative;overflow:hidden;background:#e8ecfb;}
+.book-cover img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s;}
+.book:hover .book-cover img{transform:scale(1.05);}
+.book-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,29,42,.78);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:999px;
+}
+.book-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.book-body h3{font-size:1.04rem;margin-bottom:.35rem;}
+.book-body p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .8rem;flex:1;}
+.book-meta{display:flex;flex-wrap:wrap;gap:.4rem .8rem;font-size:.78rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.book-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a93520;font-weight:600;}
+.empty-tip{display:none;grid-column:1/-1;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ---------- 榜单 ---------- */
+.rank{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;}
+.rank-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;box-shadow:var(--shadow);}
+.rank-card h3{display:flex;align-items:center;gap:.5rem;font-size:1.02rem;color:var(--brand-dark);}
+.rank-card h3 span{
+  width:26px;height:26px;border-radius:8px;background:var(--brand-light);color:#fff;
+  display:grid;place-items:center;font-size:.82rem;flex:0 0 auto;
+}
+.rank-list li{
+  display:flex;gap:.6rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);
+}
+.rank-list li:last-child{border-bottom:0;}
+.rank-list .no{color:var(--accent);font-weight:700;min-width:1.2rem;}
+.rank-list .ttl{color:var(--ink);font-weight:600;}
+
+/* ---------- 编辑点评 ---------- */
+.editor{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.review .who{font-size:.82rem;color:var(--ink-soft);}
+.review .like-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.like-count{font-size:.85rem;color:var(--accent);font-weight:700;}
+
+/* ---------- 阅读指南 / 图文 ---------- */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feat img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.feat-list li{padding:.5rem 0 .5rem 1.6rem;position:relative;color:var(--ink-soft);font-size:.94rem;}
+.feat-list li::before{
+  content:"◆";position:absolute;left:0;top:.5rem;color:var(--brand);font-size:.72rem;
+}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:1.6rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:.2s;}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.step .num{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:.6rem;
+}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .ic{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(130deg,var(--brand-dark),var(--brand) 58%,#6270e6);
+  color:#eef1ff;border-radius:20px;padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;}
+.cta p{color:#dfe4ff;max-width:38rem;margin-inline:auto;}
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.2rem;}
+.subscribe input{
+  border:0;border-radius:11px;padding:.7rem .9rem;min-width:min(100%,16rem);font-size:.92rem;color:var(--ink);
+}
+.subscribe input:focus{outline:3px solid #ffd7cd;}
+.subscribe button{
+  border:0;border-radius:11px;padding:.7rem 1.3rem;background:var(--accent);color:#fff;font-weight:600;
+  cursor:pointer;transition:.2s;font-size:.92rem;
+}
+.subscribe button:hover{background:#c9432d;}
+.form-msg{font-size:.86rem;color:#ffe2d9;margin-top:.7rem;min-height:1.2rem;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#1a1e33;color:#b7bcd6;padding:2.6rem 0 1.4rem;margin-top:2.4rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer a{color:#b7bcd6;font-size:.88rem;}
+footer a:hover{color:#fff;}
+.foot-list li{padding:.25rem 0;font-size:.88rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:space-between;
+}
+
+/* ---------- 悬浮组件 ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:rgba(27,29,42,.94);color:#fff;padding:.68rem 1.15rem;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(59,79,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .editor{grid-template-columns:1fr;}
+  .feat{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero{padding:2.4rem 0 2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .header .wrap{flex-wrap:wrap;}
+  .nav{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:32rem;}
+  .nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0;}
+  .nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .nav-search{padding:.7rem 0 .4rem;}
+  .nav-search input{flex:1;width:auto;}
+  .grid-books{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .topbar .wrap{font-size:.78rem;}
+  section{padding:2.2rem 0;}
+  .cta{padding:1.8rem 1.1rem;}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr;}
+  .logo{font-size:1.05rem;}
+  .logo-mark{width:33px;height:33px;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>额骨小说网小说 · 原创书库持续更新</span>
+    <span>更新日：2026年12月3日 · 每日推荐与榜单同步刷新</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="额骨小说网小说首页">
+      <span class="logo-mark" aria-hidden="true">额</span>
+      <span>额骨小说网小说<small>EGU NOVEL LIBRARY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#books">书库精选</a></li>
+        <li><a href="#rank">人气榜单</a></li>
+        <li><a href="#review">编辑点评</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li>
+          <form class="nav-search" id="searchForm" role="search" onsubmit="return false;">
+            <label for="siteSearch" class="skip-link">站内搜索小说的书名或关键词</label>
+            <input id="siteSearch" type="search" placeholder="搜索书名 / 题材 / 作者" autocomplete="off">
+            <button type="submit">搜索</button>
+          </form>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">原创现实向 · 悬疑向 · 都市群像</span>
+        <h1>额骨小说网小说：一处安静而可靠的中文原创阅读书库</h1>
+        <p class="lead">额骨小说网小说以“读得进去，记得住”为标准，收录都市职场、玄幻成长、悬疑推理、历史商道与女性成长等题材的原创长篇与短篇。页面结构清晰，章节阅读轻快，书单每周更新，方便读者按题材、热度与更新节奏挑选正在连载的作品。</p>
+        <p class="lead">这里没有吵闹的弹窗，也没有层层折叠的阅读门槛。打开额骨小说网小说书库，先看简介与点评，再加上书架，剩下的时间交给故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">进入书库精选</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1280+</b>在架小说作品</div>
+          <div><b>46</b>细分题材分类</div>
+          <div><b>每日</b>章节更新与书单维护</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/egu-read/800/600" alt="读者在灯下使用电子设备阅读额骨小说网小说的场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="books" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="badge">BOOK SHELF</span>
+        <h2>书库精选：按题材挑选你的下一本小说</h2>
+        <p>以下书目来自额骨小说网小说编辑部的月度筛查，兼顾更新稳定性、完成度与读者口碑。点击题材标签可即时筛选，收藏后书目会保留在当前浏览状态，便于集中查看。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="按题材筛选小说">
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">全部题材</button>
+        <button class="chip" type="button" data-cat="都市" aria-pressed="false">都市</button>
+        <button class="chip" type="button" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-cat="玄幻" aria-pressed="false">玄幻</button>
+        <button class="chip" type="button" data-cat="历史" aria-pressed="false">历史</button>
+        <button class="chip" type="button" data-cat="言情" aria-pressed="false">言情</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部题材，共 8 部推荐作品。</p>
+
+      <div class="grid grid-books" id="bookGrid">
+        <article class="book" data-cat="都市" data-title="夜班地铁的第七个乘客" data-author="陆知衡">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-1/640/400" alt="《夜班地铁的第七个乘客》都市悬疑小说封面" loading="lazy" width="640" height="400">
+            <span class="book-tag">都市 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>夜班地铁的第七个乘客</h3>
+            <p>一名夜班维修工在末班车上反复遇见同一位乘客，他决定把那七天的记录发到额骨小说网小说读者社区，随之打开的是一段被掩埋的城市旧事。</p>
+            <div class="book-meta"><span>作者：陆知衡</span><span>更新至 218 章</span><span>热度 9.6</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="悬疑" data-title="骨相笔记" data-author="沈砚秋">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-2/640/400" alt="《骨相笔记》悬疑推理小说封面，法医视角的线索图" loading="lazy" width="640" height="400">
+            <span class="book-tag">悬疑 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>骨相笔记</h3>
+            <p>年轻的笔迹鉴定师接手一桩无尸案，从旧档案里辨出伪造的年月。小说以细节推进推理，适合喜欢慢节奏解谜的额骨小说网小说读者。</p>
+            <div class="book-meta"><span>作者：沈砚秋</span><span>更新至 164 章</span><span>热度 9.3</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="玄幻" data-title="观星者与长夜城" data-author="白西楼">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-3/640/400" alt="《观星者与长夜城》玄幻小说封面，星空之下的一座古城" loading="lazy" width="640" height="400">
+            <span class="book-tag">玄幻 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>观星者与长夜城</h3>
+            <p>当长夜城的光每年只亮三次，少年观星者要用十二年的记录换一次天象答案。世界观扎实，升级线的节奏稳，是书库里常被推荐的一部。</p>
+            <div class="book-meta"><span>作者：白西楼</span><span>更新至 402 章</span><span>热度 9.5</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="历史" data-title="漕河行商录" data-author="顾南屏">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-4/640/400" alt="《漕河行商录》历史商道小说封面，舟船上满载货物的场景" loading="lazy" width="640" height="400">
+            <span class="book-tag">历史 · 日更</span>
+          </div>
+          <div class="book-body">
+            <h3>漕河行商录</h3>
+            <p>一家小茶行如何沿着漕河把生意做到三州。商战、账目、人情往来交织，读起来像看一场安静的江湖，适合对历史细节有偏爱的读者。</p>
+            <div class="book-meta"><span>作者：顾南屏</span><span>更新至 297 章</span><span>热度 9.1</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="言情" data-title="旧唱片店的雨季" data-author="林见夏">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-5/640/400" alt="《旧唱片店的雨季》都市言情小说封面，唱片架与雨窗" loading="lazy" width="640" height="400">
+            <span class="book-tag">言情 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>旧唱片店的雨季</h3>
+            <p>两家相邻的旧唱片店，一段没被寄出的歌单。故事把缓慢的告白写进日常细节里，适合在夜里慢慢读，是额骨小说网小说言情分类的常驻推荐。</p>
+            <div class="book-meta"><span>作者：林见夏</span><span>更新至 132 章</span><span>热度 9.0</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="都市" data-title="写字楼十七层" data-author="周牧之">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-6/640/400" alt="《写字楼十七层》都市职场小说封面，高层写字楼的玻璃幕墙" loading="lazy" width="640" height="400">
+            <span class="book-tag">都市 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>写字楼十七层</h3>
+            <p>一间常年空着的办公室，牵出六个人的职业选择。职场不只是会议室里的输赢，也有下班后的犹豫与坚持，这是都市题材里少见的耐读之作。</p>
+            <div class="book-meta"><span>作者：周牧之</span><span>更新至 189 章</span><span>热度 8.9</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="悬疑" data-title="渡口夜话" data-author="苏行舟">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-7/640/400" alt="《渡口夜话》悬疑短篇集封面，薄雾中的老渡口" loading="lazy" width="640" height="400">
+            <span class="book-tag">悬疑 · 完结</span>
+          </div>
+          <div class="book-body">
+            <h3>渡口夜话</h3>
+            <p>十二个关于渡口的夜晚，十二段互相呼应的人事。以短篇集形式呈现，每篇独立可读，全集完结，适合通勤路上随手翻阅。</p>
+            <div class="book-meta"><span>作者：苏行舟</span><span>已完结 · 12 篇</span><span>热度 8.8</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-cat="玄幻" data-title="赤穗城记" data-author="韩砚白">
+          <div class="book-cover">
+            <img src="https://picsum.photos/seed/egu-8/640/400" alt="《赤穗城记》玄幻成长小说封面，暮色中的山城与稻田" loading="lazy" width="640" height="400">
+            <span class="book-tag">玄幻 · 连载</span>
+          </div>
+          <div class="book-body">
+            <h3>赤穗城记</h3>
+            <p>一个种稻的少年被选中看守城门的旧钟，从此开始理解这座城的秘密。种田与成长并行，设定温和，是额骨小说网小说玄幻分类里口味偏淡的一种。</p>
+            <div class="book-meta"><span>作者：韩砚白</span><span>更新至 356 章</span><span>热度 9.2</span></div>
+            <div class="book-actions">
+              <button class="mini fav" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini copy" type="button" data-link="#books">↗ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试切换其他题材，或在顶部搜索框输入书名关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="badge">RANKING</span>
+        <h2>人气榜单：读者最近在追什么</h2>
+        <p>榜单按近十四天的阅读完成率、追更意愿与书评质量综合计算，每类只取三部，避免热度过度集中。</p>
+      </div>
+      <div class="rank">
+        <div class="rank-card">
+          <h3><span>都</span>都市题材榜</h3>
+          <ul class="rank-list">
+            <li><span class="no">01</span><span class="ttl">夜班地铁的第七个乘客</span> · 陆知衡</li>
+            <li><span class="no">02</span><span class="ttl">写字楼十七层</span> · 周牧之</li>
+            <li><span class="no">03</span><span class="ttl">凌晨四点的面包房</span> · 沈知予</li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <h3><span>悬</span>悬疑题材榜</h3>
+          <ul class="rank-list">
+            <li><span class="no">01</span><span class="ttl">骨相笔记</span> · 沈砚秋</li>
+            <li><span class="no">02</span><span class="ttl">渡口夜话</span> · 苏行舟</li>
+            <li><span class="no">03</span><span class="ttl">白塔档案室</span> · 方之遥</li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <h3><span>玄</span>玄幻题材榜</h3>
+          <ul class="rank-list">
+            <li><span class="no">01</span><span class="ttl">观星者与长夜城</span> · 白西楼</li>
+            <li><span class="no">02</span><span class="ttl">赤穗城记</span> · 韩砚白</li>
+            <li><span class="no">03</span><span class="ttl">九重雾关</span> · 楚云阶</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="badge">EDITOR'S PICK</span>
+        <h2>编辑点评：为什么值得读到最后一章</h2>
+        <p>点评由额骨小说网小说编辑部撰稿，聚焦可读性、人物与结构，不写廉价夸奖。喜欢哪一条，点一下“有用”即可。</p>
+      </div>
+      <div class="editor">
+        <article class="review">
+          <h3>《骨相笔记》：把推理放回日常</h3>
+          <p>悬疑最容易写快，也最容易写乱。这部小说反其道而行，把关键证据藏在记录时间、纸张年份和人物口述这三件小事里，读者跟着翻页时会有“我差点也发现了”的参与感。前二十章收敛，中段开始发力，人物关系没有为了反转而扭曲，这是它最难得的地方。</p>
+          <div class="who">点评人：编辑部 · 江谌（书评组）</div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false" data-base="326">👍 有用</button>
+            <span class="like-count">326</span>
+          </div>
+        </article>
+        <article class="review">
+          <h3>《观星者与长夜城》：世界观不靠说明书</h3>
+          <p>玄幻作品常把设定一次灌给读者，这部选择让规则随情节展开：光只亮三次，于是每一次都需要付代价。作者对节奏控制稳定，每十章的升级都能回收到性格成长上，而不是简单的数值变强。适合想读长篇、又怕设定太复杂的人。</p>
+          <div class="who">点评人：编辑部 · 温亦舟（内容组）</div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false" data-base="288">👍 有用</button>
+            <span class="like-count">288</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="feat">
+        <div>
+          <span class="badge" style="font-size:.75rem;letter-spacing:2px;color:var(--brand);font-weight:700;">READING GUIDE</span>
+          <h2>阅读指南：在额骨小说网小说里找到合适的节奏</h2>
+          <p>一本小说是否适合自己，往往在前三章就能判断。为了让选择更省时，我们把阅读入口做了简化：先看题材与更新状态，再看编辑点评，确认收藏，最后从最新章节或第一章开始读。三步之内，应当能决定要不要继续。</p>
+          <ul class="feat-list">
+            <li>追更作品看更新时间与章节间隔，完结作品可直接从第一章通读。</li>
+            <li>悬疑与历史题材建议连续阅读十章以上，前期铺垫较重要。</li>
+            <li>收藏的书目会按题材保留在同一浏览状态，切换标签即可回看。</li>
+            <li>阅读时可将字号与行距调整到舒适区间，长时阅读更轻松。</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/egu-guide/760/520" alt="读者在书桌前浏览额骨小说网小说书目并进行收藏筛选" loading="lazy" width="760" height="520">
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>选题材</h3>
+          <p>在书库标签中确定大方向，都市看生活质感，悬疑看结构，玄幻看设定，历史看细节，言情看人物关系。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>看状态</h3>
+          <p>连载中的作品更适合喜欢追更的读者，已完结作品则能一次读完，避免等待。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>收藏留位</h3>
+          <p>点一下收藏，书目状态变更为已收藏，方便之后集中回看，不影响当前筛选结果。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>开始阅读</h3>
+          <p>进入作品后建议先读前三章，确认叙事节奏与人物是否合拍，再决定是否长期追更。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="badge">TRENDING NOW</span>
+        <h2>本周书库动态</h2>
+        <p>额骨小说网小说的内容更新节奏与选题倾向，可通过下面这些动态了解。它们也是不少读者开启新书的第一条线索。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        <article class="step">
+          <h3>长篇连载进入中期</h3>
+          <p>《观星者与长夜城》本周更新至第四百余章，主线从观星转向城防，世界观补完的速度明显加快，评论区对其节奏评价稳定。</p>
+        </article>
+        <article class="step">
+          <h3>悬疑短篇集完结</h3>
+          <p>《渡口夜话》十二篇全部上线，末篇与前文中的渡船号、灯号形成呼应，适合连续读完，完整度在同题材中较为少见。</p>
+        </article>
+        <article class="step">
+          <h3>历史题材新增商战线</h3>
+          <p>《漕河行商录》近期加入账目核对的支线，作者在书中处理数字与人情关系的方式，成为读者讨论最多的部分。</p>
+        </article>
+        <article class="step">
+          <h3>都市作品加入职场观察</h3>
+          <p>《写字楼十七层》的人物线逐步展开，六位主角的选择各不相同，评价区出现不少关于职业方向的真实反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="badge">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于额骨小说网小说的阅读方式、书目维护与收藏状态，下面集中回答常见疑问。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书库多久更新一次？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>额骨小说网小说的推荐书目与榜单每周维护一次，连载作品的章节更新随作者节奏进行，页面上的“更新至”标注会在维护时同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的书目会消失吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在当前页面浏览期间，收藏状态会一直保留，即使切换题材筛选，再次回到全部题材时仍能看到“已收藏”的标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到一本特定的小说？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在顶部搜索框输入书名、作者名或题材关键词即可，页面会即时刷新书库结果并给出提示，找不到时可先切换为全部题材再搜索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书评与点评是谁写的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面下方的编辑点评由额骨小说网小说编辑部撰写，重点讨论叙事节奏、人物与结构，读者可以点击“有用”标记，数字会即时变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以用手机阅读吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面采用响应式布局，手机端提供折叠导航，书库自动切换为单列展示，图片与文字都会按屏幕宽度伸缩，不必左右拖动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅额骨小说网小说的更新提示</h2>
+        <p>留下联系方式，即可获得新的书单与完结提醒。我们只寄与阅读相关的内容，不做无关联推送。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <label for="subEmail" class="skip-link">输入邮箱用于接收更新提示</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅更新</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>额骨小说网小说</h3>
+        <p style="font-size:.88rem;">一个以阅读体验为先的中文原创书库。收录都市、悬疑、玄幻、历史与言情题材的小说，坚持书目可审核、内容可追溯、推荐有理由。</p>
+      </div>
+      <div>
+        <h3>书库入口</h3>
+        <ul class="foot-list">
+          <li><a href="#books">书库精选</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#review">编辑点评</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">更新提示订阅</a></li>
+          <li><a href="#books">题材筛选说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容原则</h3>
+        <ul class="foot-list">
+          <li>书目人工审核后再上架</li>
+          <li>标注连载与完结状态</li>
+          <li>点评观点与推荐理由公开</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 额骨小说网小说 · 保留所有权利</span>
+      <span>页面更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 书库筛选（标签 + 搜索统一过滤） */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('siteSearch');
+  var currentCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.title + ' ' + card.dataset.author + ' ' + card.dataset.cat).toLowerCase();
+      var keyOk = keyword === '' || text.indexOf(keyword) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    var catName = currentCat === 'all' ? '全部题材' : currentCat;
+    var extra = keyword ? '，关键词“' + keyword + '”' : '';
+    filterNote.textContent = '当前展示' + catName + extra + '，共 ' + visible + ' 部推荐作品。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword && document.querySelectorAll('#bookGrid .book[style*="none"]').length === cards.length){
+      showToast('暂无匹配小说，建议更换书名或题材关键词');
+    }else{
+      showToast('已按关键词筛选书库');
+    }
+    document.getElementById('books').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 3. 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '♡ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏书架');
+    });
+  });
+
+  /* 4. 复制链接 + Toast */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.dataset.link || '');
+      var ok = function(){ showToast('链接已复制，可分享给书友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(ok).catch(ok);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        ok();
+      }
+    });
+  });
+
+  /* 5. 编辑点评点赞数变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.base, 10);
+      var counter = btn.parentNode.querySelector('.like-count');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '👍 有用' : '✔ 已标记';
+      counter.textContent = on ? base : base + 1;
+      if(!on) showToast('已标记这条点评有用');
+    });
+  });
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 7. 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功：更新提示将发送至 ' + email + '，可随时退订。';
+    subForm.reset();
+    showToast('已提交订阅，感谢关注额骨小说网小说');
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "额骨小说网小说",
+      "url": "https://www.egu-xiaoshuo.example/",
+      "description": "额骨小说网小说阅读入口，提供原创网络小说在线书库，涵盖都市、玄幻、悬疑、历史与言情题材。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.egu-xiaoshuo.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "额骨小说网小说编辑部",
+      "url": "https://www.egu-xiaoshuo.example/",
+      "description": "以阅读体验为先的中文原创小说书库，书目人工审核后上架。",
+      "foundingDate": "2019-06-01"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "书库多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "额骨小说网小说的推荐书目与榜单每周维护一次，连载作品章节更新随作者节奏进行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以用手机阅读吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。页面采用响应式布局，手机端提供折叠导航，书库自动切换为单列展示。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+          </html>
