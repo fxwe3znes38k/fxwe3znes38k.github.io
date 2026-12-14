@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>耐点影视官网_耐点影视官网片库与制作_耐点影视官网资源</title>
+<meta name="description" content="耐点影视官网聚合耐点影视官网片库、自制剧集、展映资讯与会员服务，呈现耐点影视官网片单与观影指南。">
+<meta name="keywords" content="耐点影视官网,耐点影视官网片库,耐点影视官网自制剧,耐点影视官网会员">
+<meta name="author" content="耐点影视官网">
+<meta property="og:title" content="耐点影视官网_耐点影视官网片库与制作_耐点影视官网资源">
+<meta property="og:description" content="耐点影视官网聚合耐点影视官网片库、自制剧集、展映资讯与会员服务，呈现耐点影视官网片单与观影指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.naidian-film.example/">
+<style>
+:root{
+  --ink:#101826;
+  --ink-soft:#33405a;
+  --muted:#6b7890;
+  --paper:#f6f8fc;
+  --card:#ffffff;
+  --line:#dfe5f0;
+  --brand:#1f5fd6;
+  --brand-deep:#12409b;
+  --brand-soft:#e8f0ff;
+  --gold:#e6a53a;
+  --teal:#0f9c8f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,24,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--gold);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .6em}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem);margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--ink);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:30% 70% 62% 38%/44% 38% 62% 56%;
+  background:linear-gradient(135deg,var(--brand),#22b8a8);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .75rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.nav-menu{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-menu a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-menu a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+  background:
+    radial-gradient(1000px 460px at 80% -10%,rgba(31,95,214,.16),transparent 65%),
+    radial-gradient(760px 420px at 5% 110%,rgba(15,156,143,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--paper));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.35rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.05rem);margin:0 0 .6em;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-soft);max-width:38rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#0f1b33;aspect-ratio:4/3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(16,24,38,.72);color:#fff;
+  padding:.55rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(6px);
+}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:60rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.tag-line{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;font-weight:700;
+  color:var(--teal);margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* filters */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  position:relative;margin-left:auto;flex:1 1 15rem;min-width:12rem;
+}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  font-size:.85rem;opacity:.6;
+}
+.filter-note{width:100%;font-size:.86rem;color:var(--muted);margin:.2rem 0 0}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d8f5}
+.card-media{position:relative;aspect-ratio:16/10;background:#e9effa;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.93);
+  color:var(--brand-deep);font-size:.75rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted);margin-top:auto}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:#ffe9ec;border-color:#f6a6b4;color:#c2274a;font-weight:600}
+.mini.saved{background:#eaf7ef;border-color:#90d5a8;color:#1b7a44;font-weight:600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split.rev .split-media{order:2}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#0f1b33}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.85rem}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-soft);
+}
+.feature-list li b{display:block;color:var(--ink);margin-bottom:.15rem}
+.dot{flex:0 0 .6rem;height:.6rem;width:.6rem;border-radius:50%;background:var(--brand);margin-top:.62rem}
+
+/* stat band */
+.band{background:linear-gradient(135deg,#12409b,#1f5fd6 55%,#0f9c8f);color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,3vw,2.6rem)}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.86)}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.2rem;margin-top:1.4rem}
+.band-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:14px;padding:1rem 1.1rem}
+.band-item strong{display:block;font-size:1.6rem;font-weight:800}
+.band-item span{font-size:.86rem;color:rgba(255,255,255,.85)}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#c9d8f5;transform:translateX(4px)}
+.news-date{
+  flex:0 0 auto;font-size:.8rem;color:var(--brand-deep);font-weight:700;background:var(--brand-soft);
+  padding:.25rem .6rem;border-radius:8px;
+}
+.news-body{flex:1 1 16rem}
+.news-body h3{font-size:1rem;margin-bottom:.2rem}
+.news-body p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .22s;color:var(--brand);font-size:.85rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:18rem;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* CTA + footer */
+.cta{
+  background:linear-gradient(120deg,#0f1b33,#12409b);color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:rgba(255,255,255,.82);margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#e8f0ff;color:var(--brand-deep)}
+.site-footer{background:#0d1626;color:#c6d0e2;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c6d0e2}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-about p{font-size:.9rem;color:#9fadc4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8a99b2;
+}
+
+/* utility widgets */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#101826;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,22,38,.55);display:none;place-items:center;padding:1rem;z-index:130;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(13,22,38,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.4rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:8px;
+  padding:.2rem .6rem;cursor:pointer;font-size:1rem;
+}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  margin-bottom:.7rem;font-family:inherit;color:var(--ink);
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .split.rev .split-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    flex-direction:column;gap:.15rem;width:100%;display:none;
+    padding:.4rem 0 .6rem;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.6rem .8rem;font-size:.96rem}
+  .filter-bar{padding:.8rem}
+  .search-box{margin-left:0;flex:1 1 100%}
+  .hero-stats{gap:1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .band{padding:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"耐点影视官网",
+  "alternateName":["耐点影视","耐点影视官网片库"],
+  "url":"https://www.naidian-film.example/",
+  "description":"耐点影视官网是集片库浏览、自制剧集、展映资讯与会员服务于一体的中文影视品牌官方网站。",
+  "foundingDate":"2013-05-20",
+  "address":{"@type":"PostalAddress","addressCountry":"CN"},
+  "sameAs":["https://www.naidian-film.example/pages/weibo","https://www.naidian-film.example/pages/wechat"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"耐点影视官网",
+  "url":"https://www.naidian-film.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.naidian-film.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="耐点影视官网首页">
+      <span class="logo-mark">耐</span>
+      <span>耐点影视官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#slate" aria-current="true">片单推荐</a></li>
+        <li><a href="#originals">自制剧集</a></li>
+        <li><a href="#studio">制作实力</a></li>
+        <li><a href="#news">展映资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">会员加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">NAIDIAN FILM · 2026 展映季</span>
+        <h1 id="heroTitle">耐点影视官网：让好故事被<em>耐看</em>的镜头留住</h1>
+        <p class="hero-lead">耐点影视官网是一个以原创叙事为核心的影视品牌官方网站。从选题策划、剧本打磨到实景拍摄与后期调色，耐点影视官网把每一部作品都作为长线项目经营，为观众提供可持续追看的剧集、纪录影像与短篇实验作品。在这里可以查阅片库目录、了解制作合作方式、订阅展映与首播提醒。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#slate">浏览耐点影视官网片单</a>
+          <a class="btn btn-ghost" href="#studio">查看制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>累计上线作品</span></div>
+          <div><strong>4.8/5</strong><span>观众综合评分</span></div>
+          <div><strong>18</strong><span>常驻创作团队</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="耐点影视官网展映厅内的弧幕与观众席，用于剧集首映活动" loading="eager" width="1200" height="900">
+        <span class="hero-badge">耐点影视官网首映厅 · 同步直播</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="slate" aria-labelledby="slateTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Curated Slate</span>
+        <h2 id="slateTitle">耐点影视官网片单：按题材挑选值得慢看的故事</h2>
+        <p>耐点影视官网片库以题材、年份与播出状态三类维度整理，方便观众快速定位想看的作品。以下片单为近期重点推荐，可用下方标签与搜索框即时筛选，结果会随输入实时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="剧集" type="button">剧集</button>
+          <button class="chip" data-cat="纪录" type="button">纪录</button>
+          <button class="chip" data-cat="短篇" type="button">短篇</button>
+          <button class="chip" data-cat="动画" type="button">动画</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="slateSearch">在耐点影视官网片单中搜索</label>
+          <input id="slateSearch" type="search" placeholder="搜索片名、导演或关键词" autocomplete="off">
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 8 部推荐作品。</p>
+      </div>
+
+      <div class="grid" id="slateGrid">
+        <article class="card" data-cat="剧集" data-title="长街纪年 陈砚 年代 家族">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网剧集《长街纪年》的旧城街道实景拍摄画面" loading="lazy" width="800" height="500">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长街纪年</h3>
+            <p>以一条老街三代人的迁徙为线索，讲述普通家庭在时代褶皱里的选择。全剧采用自然光为主的摄影方案。</p>
+            <div class="card-meta"><span>导演 陈砚</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="284">👍 点赞 <span class="num">284</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="河岸十二时 林昭和 纪录片 生态">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网纪录片《河岸十二时》的清晨河面与长曝光水纹" loading="lazy" width="800" height="500">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>河岸十二时</h3>
+            <p>十二小时连续跟拍一条城市河流，记录巡河员、渔民与晨练者共处的日常秩序，声音采集同步完成。</p>
+            <div class="card-meta"><span>导演 林昭和</span><span>·</span><span>2026 夏季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="196">👍 点赞 <span class="num">196</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="北纬三十七度 苏未迟 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网剧集《北纬三十七度》的夜戏拍摄现场灯组" loading="lazy" width="800" height="500">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>北纬三十七度</h3>
+            <p>一部克制的悬疑剧，围绕一次失联事件展开多视角回溯，剪辑节奏以人物情绪而非台词推动。</p>
+            <div class="card-meta"><span>导演 苏未迟</span><span>·</span><span>2025 冬季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="341">👍 点赞 <span class="num">341</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短篇" data-title="三日梧桐 顾行舟 短篇 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网短篇《三日梧桐》的秋日街角取景照片" loading="lazy" width="800" height="500">
+            <span class="card-tag">短篇</span>
+          </div>
+          <div class="card-body">
+            <h3>三日梧桐</h3>
+            <p>四十分钟城市短篇，讲述修表匠与放学少年三天的相遇。器材选择轻量机身，保留手抖的真实感。</p>
+            <div class="card-meta"><span>导演 顾行舟</span><span>·</span><span>2025 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="152">👍 点赞 <span class="num">152</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="纸上星图 周见山 动画 手绘">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网动画《纸上星图》的手绘分镜与色卡工作台" loading="lazy" width="800" height="500">
+            <span class="card-tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上星图</h3>
+            <p>手绘质感动画，以一张折叠星图为叙事道具，探讨少年对远方的想象，每秒十二帧的逐帧完成度。</p>
+            <div class="card-meta"><span>导演 周见山</span><span>·</span><span>2026 春季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="263">👍 点赞 <span class="num">263</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="拾光者 何小满 纪录 手艺人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网纪录片《拾光者》中老匠人在工作台前修整器物" loading="lazy" width="800" height="500">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>拾光者</h3>
+            <p>走访六位手艺人，记录他们与时间相处的方式。全片无旁白，仅以现场声与人物自述构成叙事。</p>
+            <div class="card-meta"><span>导演 何小满</span><span>·</span><span>2025 夏季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="218">👍 点赞 <span class="num">218</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="潮汐表 江岸 剧集 海边">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网剧集《潮汐表》的海边堤坝全景镜头" loading="lazy" width="800" height="500">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐表</h3>
+            <p>以海边小镇灯塔管理员的日记为结构，串起十二集独立又互相呼应的故事，外景全部实拍完成。</p>
+            <div class="card-meta"><span>导演 江岸</span><span>·</span><span>2026 秋季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="305">👍 点赞 <span class="num">305</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短篇" data-title="十分钟美术馆 罗应 短篇 实验">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="耐点影视官网短篇《十分钟美术馆》在展馆内拍摄的空镜" loading="lazy" width="800" height="500">
+            <span class="card-tag">短篇</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟美术馆</h3>
+            <p>一次关于观看的实验：摄影机在美术馆停留十分钟，观众看见的是停留本身，而非作品说明。</p>
+            <div class="card-meta"><span>导演 罗应</span><span>·</span><span>2025 春季</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-base="171">👍 点赞 <span class="num">171</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="originals" aria-labelledby="origTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Originals</span>
+        <h2 id="origTitle">耐点影视官网自制剧集：从一句话到成片的耐心</h2>
+        <p>耐点影视官网每年只立项少量自制剧集，以确保每个项目都有足够的前期开发周期。我们希望作品在播出之后仍然值得回看，而不是被流量催促着完成。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=1100&q=70" alt="耐点影视官网剧组在摄影棚内讨论分镜与灯位" loading="lazy" width="1100" height="825">
+        </div>
+        <div>
+          <h3>一部耐点影视官网作品的四个阶段</h3>
+          <p>耐点影视官网的内部流程中，剧本开发往往占据项目三分之一以上的时间。我们坚持在开机前完成人物小传、情绪曲线与场景清单三份文件，让现场讨论集中在表演与调度，而不是补救漏洞。</p>
+          <ul class="feature-list">
+            <li><span class="dot"></span><div><b>选题与采风</b>创作组先做实地走访与口述采集，形成可拍摄的细节库，避免悬浮创作。</div></li>
+            <li><span class="dot"></span><div><b>剧本围读</b>主创与演员进行两轮以上围读，把对白改成真正能被说出口的句子。</div></li>
+            <li><span class="dot"></span><div><b>实景拍摄</b>优先选择真实生活环境取景，灯光以自然光加辅助光为主，保留空间原生气质。</div></li>
+            <li><span class="dot"></span><div><b>后期与展映</b>调色阶段统一场景色温，并在耐点影视官网首映厅完成内部试映与观众反馈回收。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Studio</span>
+        <h2 id="studioTitle">制作实力与人财物配置</h2>
+        <p>耐点影视官网拥有三个常驻拍摄单元与一套独立的后期机房，能够同时支撑长剧集与纪录项目的并行推进。团队规模稳定，是保证拍摄风格统一的前提。</p>
+      </div>
+      <div class="band">
+        <div>
+          <h2>把制片数据讲清楚，观众才会信任</h2>
+          <p>我们不回避成本与周期，愿意把制作过程公开在官网，让合作方与观众都能看懂一部作品是怎样被完成的。</p>
+        </div>
+        <div class="band-grid">
+          <div class="band-item"><strong>18</strong><span>常驻创作与后期人员</span></div>
+          <div class="band-item"><strong>3</strong><span>并行拍摄单元</span></div>
+          <div class="band-item"><strong>14天</strong><span>标准剧集平均拍摄周期</span></div>
+          <div class="band-item"><strong>96%</strong><span>实景镜头占比</span></div>
+          <div class="band-item"><strong>2轮</strong><span>内部试映与反馈回收</span></div>
+          <div class="band-item"><strong>0</strong><span>向观众泄露未播剧情次数</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Screening &amp; News</span>
+        <h2 id="newsTitle">展映资讯与开放活动</h2>
+        <p>耐点影视官网每月组织一次小规模展映，场地容量约一百二十座，完成后会公开现场问答记录。以下为近期资讯。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2026-11-28</span>
+          <div class="news-body">
+            <h3>《潮汐表》第十二集完成内部试映</h3>
+            <p>试映在三号放映厅进行，共回收一百零四份反馈表，观众对结尾长镜头的评价最为集中，创作组将据此微调片尾字幕节奏。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026-11-17</span>
+          <div class="news-body">
+            <h3>耐点影视官网开启冬季短片征集</h3>
+            <p>面向独立创作者征集十至二十五分钟的叙事短片，入选作品将在耐点影视官网片库设立专题页，并安排一场现场放映。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026-11-05</span>
+          <div class="news-body">
+            <h3>《河岸十二时》声音设计手记上线</h3>
+            <p>录音师分享了在潮汐时段如何处理水声层次的方案，包括防风毛套选择与后期降噪参数的取舍。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026-10-21</span>
+          <div class="news-body">
+            <h3>与两所高校影视专业达成实践合作</h3>
+            <p>合作内容包括剧组跟组实习名额与后期机房开放日，第一批十二名学生已完成剪辑区的旁站学习。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026-10-09</span>
+          <div class="news-body">
+            <h3>《纸上星图》发布手绘原画展</h3>
+            <p>展期三周，现场陈列了四百余张原画与分层赛璐珞，观众可以对照放映片段查看线条修正痕迹。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于耐点影视官网的常见问题</h2>
+        <p>以下问题整理自观众来信与合作方咨询，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">耐点影视官网片库的作品如何观看？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>大部分作品在耐点影视官网片库页面提供正片入口与预告片，部分展映专场的影片需通过站内预约获取观看时段。每一部作品页面都会标注清晰的上线日期与画质规格，方便观众安排时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员服务包含哪些权益？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>会员可以优先预约首映厅线下展映名额，获取创作手记与分镜资料包，并在新剧上线前收到提醒。会员权益不包含任何形式的商业推广内容，我们承诺页面内的推荐位只与作品质量相关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向耐点影视官网投稿短片？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>可在页面底部点击投稿入口，填写片名、时长、创作说明与联系人信息。我们会在十个工作日内完成初筛，通过者将收到进一步的素材提交说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品拍摄是否接受外部场地合作？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>接受。耐点影视官网在选景时优先考虑真实生活场所，合作场地需满足基础配电与噪音控制要求。场地沟通由制片组统一对接，不影响场地方正常经营。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观众反馈如何被采纳？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>每场试映后的反馈表会由创作组逐条阅读，形成一页讨论记录。涉及结局节奏与字幕呈现的建议，通常会在正式播出前完成调整，并在片尾记录鸣谢。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入耐点影视官网会员，与创作组一起慢看</h2>
+          <p>订阅后你将获得片库更新提示、展映预约资格与创作手记推送。我们不发无关通知，也不出售你的邮箱信息。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn" type="button">立即订阅提醒</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>耐点影视官网</h3>
+        <p>耐点影视官网以原创剧集、纪录影像与短篇实验作品为核心内容，坚持实地采风与长线开发，为观众提供值得回看的叙事作品。官网同时承担片库查询、展映预约与创作者投稿入口的功能。</p>
+      </div>
+      <div>
+        <h3>片库导航</h3>
+        <ul>
+          <li><a href="#slate">耐点影视官网片单</a></li>
+          <li><a href="#originals">自制剧集</a></li>
+          <li><a href="#studio">制作实力</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">会员订阅</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#news">展映资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@naidian-film.example">hello@naidian-film.example</a></li>
+          <li><button class="mini" id="copyLink" type="button" style="border-color:rgba(255,255,255,.3);background:transparent;color:#c6d0e2">复制官网链接</button></li>
+          <li><button class="mini" id="reportBtn" type="button" style="border-color:rgba(255,255,255,.3);background:transparent;color:#c6d0e2">内容问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 耐点影视官网 · 保留所有权利</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭对话框">×</button>
+    <h3 id="modalTitle">订阅提醒</h3>
+    <div id="modalBody">
+      <p>留下邮箱，我们会在新片上线与展映开放时通知你。</p>
+      <label class="skip" for="subEmail">邮箱</label>
+      <input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+      <button class="btn btn-primary" id="subSubmit" type="button">提交订阅</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      Array.prototype.forEach.call(navMenu.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 片单筛选与搜索 */
+  var chips = document.getElementById('chips');
+  var searchInput = document.getElementById('slateSearch');
+  var grid = document.getElementById('slateGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterNote = document.getElementById('filterNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = (activeCat === 'all') || card.getAttribute('data-cat') === activeCat;
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var kwOK = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    var old = grid.querySelector('.empty-state');
+    if(old){ old.remove(); }
+    if(visible === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = '没有找到匹配的作品，试试更换标签或缩短关键词。';
+      grid.appendChild(empty);
+    }
+    filterNote.textContent = '当前显示 ' + visible + ' 部推荐作品' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn){ return; }
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.innerHTML = '👍 点赞 <span class="num">' + base + '</span>';
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.innerHTML = '❤ 已赞 <span class="num">' + (base + 1) + '</span>';
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已加入你的收藏');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q){ return; }
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var defaultBody = modalBody.innerHTML;
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 订阅 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('订阅提醒', defaultBody);
+    document.getElementById('subSubmit').addEventListener('click', function(){
+      var email = document.getElementById('subEmail').value.trim();
+      if(!email || email.indexOf('@') < 1 || email.indexOf('.') < 0){
+        toast('请输入有效的邮箱地址');
+        return;
+      }
+      closeModal();
+      toast('订阅成功，感谢关注耐点影视官网');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('官网链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容问题反馈',
+      '<p>如发现片单信息有误或页面内容异常，请简要描述问题，我们会尽快核实。</p>' +
+      '<label class="skip" for="fbText">问题描述</label>' +
+      '<textarea id="fbText" rows="4" placeholder="描述你遇到的问题"></textarea>' +
+      '<button class="btn btn-primary" id="fbSubmit" type="button">提交反馈</button>');
+    document.getElementById('fbSubmit').addEventListener('click', function(){
+      var v = document.getElementById('fbText').value.trim();
+      if(v.length < 4){ toast('请至少填写 4 个字的问题描述'); return; }
+      closeModal();
+      toast('反馈已收到，感谢你的细心');
+    });
+  });
+})();
+</script>
+</body>
+</html>
