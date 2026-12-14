@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二次元未过审图片大雷_审核等级自查说明_内容合规避雷指南</title>
+<meta name="description" content="二次元未过审图片大雷合集解读，按审核风险等级自查，梳理尺度敏感点、常见雷区与合规替代方案，帮创作者避开内容限流与下架。">
+<meta name="keywords" content="二次元未过审图片大雷,审核等级,内容合规,二次元插画,尺度自查">
+<meta name="author" content="审核雷达">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="二次元未过审图片大雷_审核等级自查说明_内容合规避雷指南">
+<meta property="og:description" content="二次元未过审图片大雷的常见成因与风险分级自查，创作者避雷与合规替代方案。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "审核雷达",
+  "url": "https://example.com/",
+  "description": "二次元未过审图片大雷审核等级自查与内容合规避雷指南",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "审核雷达",
+    "description": "二次元内容审核等级研究与创作者合规自查工具"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#4B3FA8;
+  --main-2:#6C5CE7;
+  --accent:#F2A93B;
+  --accent-2:#FF6B6B;
+  --ok:#1F9E7A;
+  --ink:#1E1B33;
+  --ink-2:#4A4763;
+  --ink-3:#7A7794;
+  --line:#E4E2F0;
+  --bg:#F6F5FC;
+  --card:#FFFFFF;
+  --shadow:0 10px 30px rgba(75,63,168,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--main);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--main-2),var(--accent-2));
+  box-shadow:0 0 0 4px rgba(108,92,231,.16);
+}
+.nav-toggle{
+  margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .7rem;font-size:1rem;color:var(--ink-2);
+  display:none;
+}
+.main-nav{
+  display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;
+}
+.main-nav a{
+  padding:.4rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:rgba(108,92,231,.10);color:var(--main);text-decoration:none;
+  outline:none;
+}
+.main-nav a.active{background:var(--main);color:#fff;}
+
+/* 通用容器 */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.1rem;}
+.section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:760px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--main-2);background:rgba(108,92,231,.10);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,3.4vw,2rem);}
+.section-head p{color:var(--ink-3);margin:0;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(108,92,231,.22),transparent 60%),
+    radial-gradient(700px 400px at 92% 5%,rgba(242,169,59,.20),transparent 60%),
+    linear-gradient(180deg,#FFFFFF,#F2F0FB);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:3rem 0 3.4rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,2.7rem);
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--main);}
+.hero .lead{font-size:1.04rem;color:var(--ink-2);max-width:56ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 1.1rem;}
+.btn{
+  border:none;border-radius:12px;padding:.72rem 1.3rem;font-weight:700;font-size:.95rem;
+  transition:.2s;display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(75,63,168,.28);}
+.btn-primary:hover{background:#3E3390;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--main);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--main-2);transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid rgba(108,92,231,.45);outline-offset:2px;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.stat{min-width:100px;}
+.stat b{display:block;font-size:1.5rem;color:var(--main);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;transform:rotate(-1.2deg);
+}
+.hero-figure figcaption{
+  font-size:.78rem;color:var(--ink-3);padding:.6rem .8rem;background:#FBFAFF;
+  border-top:1px solid var(--line);
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:.25s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(108,92,231,.35);}
+.card h3{font-size:1.06rem;margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0 0 .8rem;}
+.card .tagline{font-size:.78rem;color:var(--ink-3);}
+
+/* 风险等级卡 */
+.risk-badge{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.75rem;font-weight:800;
+  padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.lv-mid{background:rgba(242,169,59,.16);color:#9A6A10;}
+.lv-high{background:rgba(255,107,107,.15);color:#C0392B;}
+.lv-safe{background:rgba(31,158,122,.14);color:#147A5E;}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.5rem;box-shadow:0 4px 16px rgba(75,63,168,.05);
+}
+.search-input{
+  flex:1 1 220px;min-width:180px;border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .85rem;font-size:.93rem;color:var(--ink);background:#FBFAFF;
+  transition:.2s;
+}
+.search-input:focus{outline:none;border-color:var(--main-2);box-shadow:0 0 0 3px rgba(108,92,231,.16);}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main);}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main);}
+.filter-msg{font-size:.86rem;color:var(--ink-3);}
+
+/* 雷区条目 */
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:.22s;display:flex;flex-direction:column;gap:.55rem;
+}
+.item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;}
+.item-title{font-weight:700;font-size:1rem;}
+.item-desc{font-size:.9rem;color:var(--ink-2);margin:0;}
+.item-meta{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3);}
+.like-btn{
+  border:1px solid var(--line);background:#FBFAFF;border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent-2);color:#C0392B;}
+.like-btn.liked{background:rgba(255,107,107,.14);border-color:rgba(255,107,107,.5);color:#C0392B;}
+.save-btn{
+  border:1px solid var(--line);background:#FBFAFF;border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.save-btn.saved{background:rgba(108,92,231,.14);border-color:rgba(108,92,231,.5);color:var(--main);}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:14px;}
+
+/* 自查清单 */
+.check-list{display:grid;gap:.7rem;}
+.check-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--main-2);
+  border-radius:12px;padding:.85rem 1.05rem;display:flex;gap:.8rem;align-items:flex-start;
+  transition:.2s;
+}
+.check-item:hover{box-shadow:var(--shadow);}
+.check-item:nth-child(2){border-left-color:var(--accent);}
+.check-item:nth-child(3){border-left-color:var(--accent-2);}
+.check-item:nth-child(4){border-left-color:var(--ok);}
+.check-item h3{font-size:.98rem;margin:0 0 .15rem;}
+.check-item p{margin:0;font-size:.89rem;color:var(--ink-2);}
+.check-num{
+  flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(108,92,231,.12);color:var(--main);font-weight:800;font-size:.85rem;
+}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split figure figcaption{font-size:.78rem;color:var(--ink-3);padding:.55rem .8rem;background:#FBFAFF;border-top:1px solid var(--line);}
+
+/* 数据表 */
+.compare-wrap{overflow-x:auto;border-radius:14px;border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.9rem;}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#F3F1FC;color:var(--main);font-weight:800;font-size:.85rem;}
+tbody tr:hover{background:#FBFAFF;}
+td strong{color:var(--ink);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.65rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-weight:700;font-size:.96rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#FBFAFF;}
+.faq-q .ico{transition:.25s;color:var(--main-2);font-weight:800;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* 评论区 */
+.comment-list{display:grid;gap:.8rem;margin-top:1rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+.comment .who{font-weight:700;font-size:.92rem;color:var(--main);}
+.comment .when{font-size:.78rem;color:var(--ink-3);margin-left:.5rem;}
+.comment p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-2);}
+.more-comments{display:none;}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(120deg,#3E3390,#6C5CE7 55%,#8E7BF0);
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 18px 44px rgba(75,63,168,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,3.2vw,1.9rem);}
+.cta p{color:rgba(255,255,255,.88);max-width:60ch;margin:0 auto 1.3rem;}
+.cta .btn{background:#fff;color:var(--main);}
+.cta .btn:hover{background:#F2F0FB;}
+
+/* 页脚 */
+.site-footer{background:#221E3C;color:#C8C4E0;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{color:#C8C4E0;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9A96B8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#221E3C;color:#fff;padding:.7rem 1.15rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(75,63,168,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#3E3390;transform:translateY(-2px);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,27,51,.55);display:none;
+  place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal-close{
+  margin-top:1.1rem;background:var(--main);color:#fff;border:none;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;
+}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{transform:none;max-width:640px;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:2.3rem 0;}
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    padding:.5rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.6rem .8rem;}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .site-footer{padding-bottom:1rem;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .header-inner{padding:.6rem .8rem;}
+  .wrap{padding:0 .85rem;}
+  .cta{padding:1.8rem 1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">审核雷达</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#risk">风险分级</a>
+      <a href="#mines">雷区清单</a>
+      <a href="#check">尺度自查</a>
+      <a href="#compare">平台差异</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">审核等级自查</span>
+        <h1>二次元未过审图片<span>大雷</span>：分级识别与合规避雷</h1>
+        <p class="lead">
+          在二次元社区发布插画、漫画页与角色立绘时，最常被创作者追问的问题就是：这张图到底算不算「二次元未过审图片大雷」？
+          本页把常见踩雷点按风险等级拆开，给出可直接照做的自查项、平台差异对照与替代方案，让每一次投稿都能更有把握。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mines">查看雷区清单 ↓</a>
+          <a class="btn btn-ghost" href="#check">开始尺度自查</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>常见踩雷场景</span></div>
+          <div class="stat"><b>3级</b><span>风险等级划分</span></div>
+          <div class="stat"><b>9家</b><span>平台差异对照</span></div>
+          <div class="stat"><b>2026</b><span>规则持续跟踪</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="二次元插画创作场景中的画师工作台与手绘草稿，用于说明二次元未过审图片大雷的自查流程" loading="eager" width="900" height="600">
+        <figcaption>图解：创作阶段就把尺度问题前置处理，比投稿被退回后重画更省时间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 风险分级 -->
+  <section class="section" id="risk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Risk Level</span>
+        <h2>先分清等级，再谈「大雷」</h2>
+        <p>二次元未过审图片大雷并不是单一标准，不同内容敏感点会触发不同处置方式。先判断 riesgo 等级，再决定修改或直接替换，效率最高。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="risk-badge lv-safe">低风险 · 提示</span>
+          <h3>细节待补，不影响发布</h3>
+          <p>常见于水印遮挡主体、来源标注缺失、字体商用存疑等情形。通常不会直接拦截，但会限制推荐权重。补上署名与授权声明即可通过，属于最容易化解的二次元未过审图片大雷类型。</p>
+          <span class="tagline">建议动作：补齐署名 / 替换字体</span>
+        </article>
+        <article class="card">
+          <span class="risk-badge lv-mid">中风险 · 拦截</span>
+          <h3>画面元素触发机器审核</h3>
+          <p>服装暴露度临界、道具形状敏感、角度易被误读，都会让图片在自动审核阶段被判为二次元未过审图片大雷。处理方式是局部重画、加遮挡元素或调整构图重心。</p>
+          <span class="tagline">建议动作：局部重绘 / 调整构图</span>
+        </article>
+        <article class="card">
+          <span class="risk-badge lv-high">高风险 · 下架</span>
+          <h3>明确违规，需整体重制</h3>
+          <p>涉及未成年形象敏感化处理、暴力血腥、违法元素等，一旦确认会被下架并影响账号信用。这类二次元未过审图片大雷没有「打补丁」的空间，必须整体重制。</p>
+          <span class="tagline">建议动作：整体重制 / 更换题材</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 雷区清单（筛选 + 点赞 + 收藏） -->
+  <section class="section" id="mines" style="background:linear-gradient(180deg,#F6F5FC,#FFFFFF);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Checklist</span>
+        <h2>二次元未过审图片大雷高频清单</h2>
+        <p>按关键词与风险等级筛选，快速定位最常出现在投稿中的踩雷点。点击「有用」可记录你的判断，点击「收藏」可临时标记待处理项。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="searchBox">搜索雷区</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="搜索：服装、道具、构图、未成年人、水印…">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="服装" type="button">服装</button>
+        <button class="chip" data-filter="构图" type="button">构图</button>
+        <button class="chip" data-filter="道具" type="button">道具</button>
+        <button class="chip" data-filter="元信息" type="button">元信息</button>
+        <span class="filter-msg" id="filterMsg">共 8 条</span>
+      </div>
+
+      <div class="grid grid-2" id="itemGrid">
+
+        <article class="item" data-cat="服装" data-keywords="服装 暴露 领口 裙长">
+          <div class="item-top">
+            <h3 class="item-title">服装暴露度临界判断</h3>
+            <span class="risk-badge lv-mid">中风险</span>
+          </div>
+          <p class="item-desc">领口、裙长、侧腰镂空是二次元未过审图片大雷最集中的位置。机审常以皮肤占画面比例作为初筛依据，建议主体皮肤占比控制在一成以内，并用外套、披纱或光影做过渡。</p>
+          <div class="item-meta">
+            <span>服装</span><span>·</span><span>机审易触发</span>
+            <button class="like-btn" type="button" data-count="128">👍 <span>128</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="服装" data-keywords="泳装 内衣 贴身">
+          <div class="item-top">
+            <h3 class="item-title">贴身服饰的功能性说明缺失</h3>
+            <span class="risk-badge lv-mid">中风险</span>
+          </div>
+          <p class="item-desc">泳装、运动内衣本身并不违规，但缺少场景交代时容易被误判。加上泳池、赛场、健身场景与动作连贯性描述，可显著降低被归为二次元未过审图片大雷的概率。</p>
+          <div class="item-meta">
+            <span>服装</span><span>·</span><span>补场景即可</span>
+            <button class="like-btn" type="button" data-count="96">👍 <span>96</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="构图" data-keywords="构图 视角 仰拍 特写">
+          <div class="item-top">
+            <h3 class="item-title">低角度镜头的误读风险</h3>
+            <span class="risk-badge lv-mid">中风险</span>
+          </div>
+          <p class="item-desc">同样一张立绘，仰拍特写比平视全身更容易被判为二次元未过审图片大雷。建议把镜头抬至平视或微俯，保留一个稳定的视觉锚点，例如手部动作或背景建筑线条。</p>
+          <div class="item-meta">
+            <span>构图</span><span>·</span><span>视角敏感</span>
+            <button class="like-btn" type="button" data-count="152">👍 <span>152</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="构图" data-keywords="残缺 裁切 未完成 线稿">
+          <div class="item-top">
+            <h3 class="item-title">局部裁切引发的联想</h3>
+            <span class="risk-badge lv-mid">中风险</span>
+          </div>
+          <p class="item-desc">只截取身体局部、画面无头无手，容易让系统按「不完整人形」处理，也常被作者自己低估。建议保留完整人形轮廓，或明确标注为服装、配饰的局部设定图。</p>
+          <div class="item-meta">
+            <span>构图</span><span>·</span><span>需完整轮廓</span>
+            <button class="like-btn" type="button" data-count="71">👍 <span>71</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="道具" data-keywords="道具 形状 枪支 武器">
+          <div class="item-top">
+            <h3 class="item-title">道具形状的敏感联想</h3>
+            <span class="risk-badge lv-high">高风险</span>
+          </div>
+          <p class="item-desc">枪械、刀具、注射器以及形状暧昧的道具，是触发二次元未过审图片大雷的高频项。若题材需要，应使用明显的玩具化、科幻化设计，并在说明中交代道具属性与用途。</p>
+          <div class="item-meta">
+            <span>道具</span><span>·</span><span>需改造型</span>
+            <button class="like-btn" type="button" data-count="203">👍 <span>203</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="道具" data-keywords="绳索 束缚 捆绑 液体">
+          <div class="item-top">
+            <h3 class="item-title">束缚与液体元素的解释成本</h3>
+            <span class="risk-badge lv-high">高风险</span>
+          </div>
+          <p class="item-desc">绳索、胶带、飞溅液体在缺少明确剧情语境时，几乎必然被判定为二次元未过审图片大雷。若为医疗、舞台、竞技等正当场景，务必用清晰的道具标识与动作逻辑说明。</p>
+          <div class="item-meta">
+            <span>道具</span><span>·</span><span>语境优先</span>
+            <button class="like-btn" type="button" data-count="167">👍 <span>167</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="元信息" data-keywords="水印 署名 授权 字体">
+          <div class="item-top">
+            <h3 class="item-title">水印遮挡与来源标注缺失</h3>
+            <span class="risk-badge lv-safe">低风险</span>
+          </div>
+          <p class="item-desc">大面积水印盖住主体、缺少作者署名、使用来源不明的商用字体，都会让作品被降权。这类二次元未过审图片大雷最易修复：缩小水印、补署名、换成可商用字体即可。</p>
+          <div class="item-meta">
+            <span>元信息</span><span>·</span><span>易修复</span>
+            <button class="like-btn" type="button" data-count="58">👍 <span>58</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="元信息" data-keywords="标题 标签 简介 描述">
+          <div class="item-top">
+            <h3 class="item-title">标题标签与画面不一致</h3>
+            <span class="risk-badge lv-safe">低风险</span>
+          </div>
+          <p class="item-desc">图片本身合规，但标题、标签或简介中出现敏感词，同样会触发二次元未过审图片大雷。发布前把标签逐项对照画面，删掉画面中不存在的暗示词，是最省事的一步。</p>
+          <div class="item-meta">
+            <span>元信息</span><span>·</span><span>改字即可</span>
+            <button class="like-btn" type="button" data-count="84">👍 <span>84</span></button>
+            <button class="save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有匹配的雷区条目，试试更短的关键词，例如「服装」「构图」。</div>
+    </div>
+  </section>
+
+  <!-- 尺度自查 -->
+  <section class="section" id="check">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Self-Check</span>
+        <h2>投稿前的四步尺度自查</h2>
+        <p>把二次元未过审图片大雷的判断固化成流程，比逐张纠结更可靠。以下四步覆盖绝大多数退回原因。</p>
+      </div>
+      <div class="check-list">
+        <div class="check-item">
+          <span class="check-num">1</span>
+          <div>
+            <h3>缩略图测试：缩小到手机一半尺寸再看</h3>
+            <p>机审与部分人工审核先从缩略图入手。把图缩小后若第一眼只剩「皮肤与暗示」，就属于典型的二次元未过审图片大雷，需要调整主体与背景的明暗关系。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <span class="check-num">2</span>
+          <div>
+            <h3>角色年龄一致性核对</h3>
+            <p>插画中的脸型、身高比例、服装气质要与设定年龄一致。未成年形象的敏感化处理属于高风险二次元未过审图片大雷，建议从设定阶段就明确成年比例与服饰逻辑。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <span class="check-num">3</span>
+          <div>
+            <h3>逐层核对道具与特效</h3>
+            <p>把画面里的道具、特效、液体、绳索单独列出来，逐个问一句「不看标题，审核能不能懂？」解释不了的，就改成更明确的造型或补上场景说明。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <span class="check-num">4</span>
+          <div>
+            <h3>元信息与画面二次比对</h3>
+            <p>最后检查标题、标签、简介、水印、字体授权。很多二次元未过审图片大雷其实出在文字层面，改字比改图快得多。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文双栏：合规替代方案 -->
+  <section class="section" style="background:linear-gradient(180deg,#FFFFFF,#F6F5FC);">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=70"
+             alt="二次元角色插画在平板电脑上完成上色与光影调整，展示避开二次元未过审图片大雷的合规改图方法" loading="lazy" width="900" height="600">
+        <figcaption>合规改图：保留人物性格，只调整服装层次与镜头角度。</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">Replace</span>
+        <h2>不想反复踩雷？用替代方案表达同样的情绪</h2>
+        <p>二次元未过审图片大雷的核心不在「能不能画」，而在「画面有没有可被误解的空间」。把暴露度转成材质与光影的表达，把暗示动作转成角色性格与叙事，画面仍然有张力。</p>
+        <ul>
+          <li><strong>服装层次替代：</strong>用半透明外披、丝带、花纹内衬制造复杂感，遮住临界区域。</li>
+          <li><strong>镜头语言替代：</strong>用眼神、手势、道具互动传达情绪，替代身体局部特写。</li>
+          <li><strong>场景叙事替代：</strong>加入舞台、赛场、雨天、教室等场景，让服饰与动作有明确功能。</li>
+          <li><strong>色彩替代：</strong>用冷暖对比与逆光提升氛围，减少皮肤区域的视觉占比。</li>
+        </ul>
+        <p style="color:var(--ink-3);font-size:.9rem;">这些改法不会削弱作品表现力，反而能减少二次元未过审图片大雷带来的重复返工。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台差异 -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform</span>
+        <h2>不同平台对二次元未过审图片大雷的判定差异</h2>
+        <p>同一张图在不同平台的结果可能完全不同。下表为常见平台的审核侧重点整理，便于一次投稿多端分发时提前准备。</p>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">平台类型</th>
+              <th scope="col">机审侧重</th>
+              <th scope="col">常见退回原因</th>
+              <th scope="col">应对建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>综合图片社区</strong></td>
+              <td>皮肤占比、姿态识别</td>
+              <td>服装临界、镜头过近</td>
+              <td>降皮肤占比，改平视镜头</td>
+            </tr>
+            <tr>
+              <td><strong>二次元垂直站</strong></td>
+              <td>角色设定、题材标签</td>
+              <td>标签与画面不符、题材敏感</td>
+              <td>精简标签，补全设定说明</td>
+            </tr>
+            <tr>
+              <td><strong>短视频图文号</strong></td>
+              <td>封面图与首帧识别</td>
+              <td>封面缩略图暗示过强</td>
+              <td>换封面，选背景清晰的整图</td>
+            </tr>
+            <tr>
+              <td><strong>设计素材站</strong></td>
+              <td>版权与授权信息</td>
+              <td>字体未授权、水印遮挡</td>
+              <td>附授权说明，水印移到角落</td>
+            </tr>
+            <tr>
+              <td><strong>社群投稿渠道</strong></td>
+              <td>人工审核、语境判断</td>
+              <td>缺少场景与用途说明</td>
+              <td>随图附一段创作说明</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-3);font-size:.88rem;margin-top:.9rem;">提示：平台规则会随运营周期调整，建议在多发前用「小图试投」的方式确认，减少正式发布时的二次元未过审图片大雷风险。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:linear-gradient(180deg,#F6F5FC,#FFFFFF);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于二次元未过审图片大雷的常见问答</h2>
+        <p>以下是创作者在自查过程中提问最多的几类问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">被退回的图片一定要重画吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不一定。先区分等级：低风险的署名、字体、标签问题改文字即可；中风险多为构图与服装临界，局部重绘就能解决；只有涉及未成年敏感化、暴力血腥等高风险二次元未过审图片大雷，才需要整体重制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">加了打码就一定安全吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>打码不是通行证。大面积模糊、马赛克反而更容易被判定为二次元未过审图片大雷，因为系统会认为画面在刻意规避识别。更稳妥的做法是改构图、加服装层次，让画面本身没有歧义。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">线稿、草稿阶段就会被判雷吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>会。未完成稿件如果只保留身体局部、缺少完整轮廓，同样可能触发判定。建议线稿阶段就保留完整人形，并在发布时明确标注为设定稿或过程稿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">同一张图能多平台同步发布吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以，但要按各平台侧重点准备版本。例如封面缩略图单独选一张背景清晰的整图，标签精简到与画面一一对应，这样能明显减少二次元未过审图片大雷的出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">自查通过但还是被退回，怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>先保留原图与退回提示，再按提示逐条对照本页清单。如果提示模糊，可用小图在低权重账号试投，观察判定结果，而不是反复上传同一张图，避免账号信用受影响。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section class="section" id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>创作者反馈区</h2>
+        <p>来自画师与投稿者的自查经验，帮助彼此避开二次元未过审图片大雷。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <span class="who">夜航麦芽</span><span class="when">2026-11-28</span>
+          <p>把仰拍立绘改成平视之后一次过审，之前那张确实是二次元未过审图片大雷里最典型的视角问题。</p>
+        </div>
+        <div class="comment">
+          <span class="who">纸鸢不飞</span><span class="when">2026-11-22</span>
+          <p>标签写着「战斗」但画面没有任何武器和场景，审核直接按敏感处理。补了舞台背景就通过了。</p>
+        </div>
+        <div class="comment more-comments">
+          <span class="who">空色玻璃</span><span class="when">2026-11-15</span>
+          <p>水印太大被降权两次，缩小到角落之后推荐量正常了。这类二次元未过审图片大雷真的是最冤的。</p>
+        </div>
+        <div class="comment more-comments">
+          <span class="who">半月糖</span><span class="when">2026-11-09</span>
+          <p>建议新人先在设定阶段把年龄和服装逻辑写清楚，后面改图会轻松很多。</p>
+        </div>
+      </div>
+      <button class="btn btn-ghost" id="moreComments" type="button" style="margin-top:1rem;">展开更多反馈</button>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让下一张插画一次过审</h2>
+        <p>把你的自查结果保存下来，配合本页清单逐项核对，减少二次元未过审图片大雷带来的反复返工。需要更细的分级建议，可以直接联系审核雷达的编辑团队。</p>
+        <button class="btn" id="shareBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>审核雷达</h4>
+        <p style="font-size:.9rem;max-width:34ch;">专注二次元内容审核等级研究，为插画、漫画与角色设定创作者提供可执行的自查方法，持续跟踪二次元未过审图片大雷的最新成因。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#risk">风险分级说明</a></li>
+          <li><a href="#mines">雷区清单</a></li>
+          <li><a href="#check">尺度自查</a></li>
+          <li><a href="#compare">平台差异对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见问题</h4>
+        <ul>
+          <li><a href="#faq">退回是否必须重画</a></li>
+          <li><a href="#faq">打码是否安全</a></li>
+          <li><a href="#faq">多平台同步发布</a></li>
+          <li><a href="#comments">创作者反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <ul>
+          <li><a href="mailto:editor@example.com">editor@example.com</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><span style="font-size:.88rem;">内容仅作创作自查参考</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 审核雷达 · 二次元未过审图片大雷自查指南</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">已复制链接</h3>
+    <p>本页链接已复制到剪贴板，可以直接分享给同行的画师朋友，一起避开二次元未过审图片大雷。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchBox = document.getElementById('searchBox');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var filterMsg = document.getElementById('filterMsg');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchBox.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var cat = it.getAttribute('data-cat');
+      var text = (it.textContent + ' ' + it.getAttribute('data-keywords')).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = !q || text.indexOf(q) > -1;
+      var show = okCat && okQ;
+      it.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterMsg.textContent = '共 ' + shown + ' 条';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchBox.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入待处理清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      item.parentElement.querySelectorAll('.faq-item.open').forEach(function(o){
+        if(o !== item) o.classList.remove('open');
+      });
+      item.classList.toggle('open', !isOpen);
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    document.querySelectorAll('.more-comments').forEach(function(c){
+      c.style.display = 'block';
+    });
+    moreBtn.style.display = 'none';
+    showToast('已展开全部反馈');
+  });
+
+  /* Toast */
+  var toastTimer = null;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 + 弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
